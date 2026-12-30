@@ -35,6 +35,13 @@ app.get('/register',function(req,res){
 })
 
 
+//Post - send the data to server(from frontend we will get the data)
+app.post('/cart',(req,res)=>{
+    res.send('Order Confirmed')
+})
+
+
+
 //Step 4 : Start The Backend server by using app.listen()
 //Synatx : app.listen(PORT_Number, function(){ })
 
